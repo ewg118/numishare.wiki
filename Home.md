@@ -9,4 +9,4 @@ The application can be deployed on any platform, but a stable Linux server distr
 1. [Deploying eXist-db]()
 1. [Cloning and Activating Numishare]()
 1. [Installing Apache2 and Enabling mod_proxy]()
-1. [Tomcat Authentication]()
+1. [Tomcat Authentication](https://github.com/ewg118/numishare/wiki/Tomcat-Authentication)
