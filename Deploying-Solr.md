@@ -12,7 +12,7 @@ Numishare requires [Apache Solr](http://lucene.apache.org/solr/) to power its pu
 1. Insert the following XML fragment (substituting directory paths when necessary):
 
     <Context docBase="/var/lib/tomcat7/webapps/solr.war" debug="0" crossContext="true" >
-       <Environment name="solr/home" type="java.lang.String" value="/usr/local/projects/numishare/solr-home" override="true" />
+        <Environment name="solr/home" type="java.lang.String" value="/usr/local/projects/numishare/solr-home" override="true" />
     </Context>
 
 $NUMISHARE_HOME/solr-home/solr.xml contains contains multicore information. By default it includes the following snippet of XML: 
