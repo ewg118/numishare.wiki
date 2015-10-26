@@ -47,3 +47,5 @@ By default, the BASIC authentication method is enabled in Orbeon, which means a 
                     <form-error-page>/numishare/login-failed</form-error-page>
             </form-login-config>
     </login-config>
+
+The /numishare/login and /numishare/login-failed paths above are defined in the Numishare Page Flow Controller (page-flow.xml) in the root installation directory.
