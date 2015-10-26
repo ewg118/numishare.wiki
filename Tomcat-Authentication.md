@@ -35,3 +35,15 @@ Edit `/var/lib/tomcat7/webapps/orbeon/WEB-INF/web.xml` and scroll to the bottom 
 In essence, this restricts anything in the /numishare/admin/* namespace to an authenticated user from the numishare-admin and other project Tomcat roles. The authentication method is BASIC (in contrast with FORM), so the login is performed through a browser popup window rather than a web page.
 
 **Note** The XForms web form pages (admin and admin/import) do not function via Apache Proxypass, so you will have to access the administrative section through Orbeon directly at port 8080.
+
+
+## FORM Authentication
+By default, the BASIC authentication method is enabled in Orbeon, which means a simple, browser-based popup window will appear when attempting to access the Admin panel. This may be replaced with a login form page. The login and login-error pages are contained within the EADitor installation. The default `login-config` may be replaced with the following:
+
+    <login-config>
+            <auth-method>FORM</auth-method>
+            <form-login-config>
+                    <form-login-page>/numishare/login</form-login-page>
+                    <form-error-page>/numishare/login-failed</form-error-page>
+            </form-login-config>
+    </login-config>
