@@ -38,7 +38,7 @@ In essence, this restricts anything in the /numishare/admin/* namespace to an au
 
 
 ## FORM Authentication
-By default, the BASIC authentication method is enabled in Orbeon, which means a simple, browser-based popup window will appear when attempting to access the Admin panel. This may be replaced with a login form page. The login and login-error pages are contained within the EADitor installation. The default `login-config` may be replaced with the following:
+By default, the BASIC authentication method is enabled in Orbeon, which means a simple, browser-based popup window will appear when attempting to access the Admin panel. This may be replaced with a login form page. The login and login-error pages are contained within the Numishare installation. The default `login-config` may be replaced with the following:
 
     <login-config>
             <auth-method>FORM</auth-method>
