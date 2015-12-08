@@ -21,5 +21,5 @@ Numishare has two administration interfaces: one for the Numishare superadmin ac
 
 ### [Project Admin]()
 * [Object List (Admin Home)](https://github.com/ewg118/numishare/wiki/Object-List)
-* [Edit Object]()
+* [Edit Object](https://github.com/ewg118/numishare/wiki/Edit-Object)
 * [Modify Settings](https://github.com/ewg118/numishare/wiki/Modify-Settings)
