@@ -16,7 +16,6 @@ Numishare has two administration interfaces: one for the Numishare superadmin ac
 
 ## Administration
 ### Numishare Superadmin
-1. [Collections List]()
+1. [Collections List](https://github.com/ewg118/numishare/wiki/Collections-List)
 
 ### Project Admin
-### Individual Projects
