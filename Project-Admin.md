@@ -4,4 +4,4 @@ It contains the following sections:
 
 * [Object List (Admin Home)](https://github.com/ewg118/numishare/wiki/Object-List)
 * [Edit Object]()
-* [Modify Settings]()
+* [Modify Settings](https://github.com/ewg118/numishare/wiki/Modify-Settings)
