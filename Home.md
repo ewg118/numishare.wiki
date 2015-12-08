@@ -9,7 +9,7 @@ The application can be deployed on any platform, but a stable Linux server distr
 1. [Deploying Solr](https://github.com/ewg118/numishare/wiki/Deploying-Solr)
 1. [Deploying eXist-db](https://github.com/ewg118/numishare/wiki/Deploying-eXist)
 1. [Tomcat Authentication](https://github.com/ewg118/numishare/wiki/Tomcat-Authentication)
-1. [Installing Apache2 and Enabling mod_proxy]()
+1. [Installing Apache2 and Enabling mod_proxy](https://github.com/ewg118/numishare/wiki/Enabling-Apache-Proxypass)
 1. [Numishare Themes](https://github.com/ewg118/numishare/wiki/Numishare-Themes)
 
 # Interfaces
