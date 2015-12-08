@@ -1,0 +1,5 @@
+The Numishare Superadmin panel allows Tomcat users of the 'numishare-admin' role the authority to create and delete collections, as well as perform CRUD and publication operations on individual projects. The admin panel is accessible at `http://servername:8080/orbeon/numishare/admin/`. **Note: ** The admin panel can not be placed behind an Apache proxy. 
+
+When logging into the Superadmin panel, a list of existing Numishare collections will be displayed, if any. The administrator has the ability to create new collections by clicking on the "Add Collection" link. If there are collections, the Actions column of the Collections List table will contain the options to edit the collection or delete it. Deleting a collection is irreversible, so it is advised to create a backup first. Editing a collection switch the Superadmin interface to the [Project Admin]() interface.
+
+## Creating a Collection
