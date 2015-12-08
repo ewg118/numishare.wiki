@@ -10,3 +10,13 @@ The application can be deployed on any platform, but a stable Linux server distr
 1. [Deploying eXist-db](https://github.com/ewg118/numishare/wiki/Deploying-eXist)
 1. [Tomcat Authentication](https://github.com/ewg118/numishare/wiki/Tomcat-Authentication)
 1. [Installing Apache2 and Enabling mod_proxy]()
+
+# Interfaces
+Numishare has two administration interfaces: one for the Numishare superadmin accounts ('numishare-admin' Tomcat role) and one for users that belong to individual projects. If you are running Numishare for the first time, please refer to the Numishare Superadmin documentation, which contains information about creating and configuring new project collections in the eXist XML database.
+
+## Administration
+### Numishare Superadmin
+1. [Collections List]()
+
+### Project Admin
+### Individual Projects
