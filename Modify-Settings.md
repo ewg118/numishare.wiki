@@ -22,3 +22,16 @@ The General Settings form contains a handful of sections to change the following
 
 ## Boilerplate
 This page contains a number of fields that will pre-populate new NUDS records, e.g., maintenance agency, copyright holder, licensing terms, etc.
+
+## Local Types and Symbol Positions
+Local Types are the values which are bound to the @localType attributes within the NUDS records. So far there is no restriction on the elements in which these Local Type attributes may appear. Local Types are repeatable. The required fields for each Local Type are "Attribute Value" (an xs:NMTOKEN, according to the XML Schema specifications) and "Textual Label," the human-readable label for the attribute. The language of the label must be specified. These labels are repeatable, but there must not be more than one language per label. This facilitates multilingual translations for Local Types.
+
+Symbol Positions are similar in structure to Local Types. These values are bound to the @position attribute for NUDS symbol elements. Like Local Types, Symbol Positions require an "Attribute Value" and repeatable "Textual Labels" bound to languages. Additionally, a drop down menu for "Side" allows a user to specify whether the position is allowed on the obverse, reverse, or both sides of a coin.
+
+## Theme and Layout
+The theme and layout page allows the user to select the layout of the images and metadata on the object record page (applies to physical object collections only) and the alignment of the facets on the browse page. A drop down menu for the theme is available. This drop down menu is generated dynamically from the themes that are available in the Numishare Themes Orbeon project (`oxf:/apps/numishare-themes). The default theme is called 'default.' See Numishare Themes for further documentation.
+
+## Advanced Settings
+This page allows the user to change the URL for the Numishare Solr core. If running on Tomcat at the default port of 8080 on the same server as Orbeon, this URL should be `http://localhost:8080/solr/numishare-published/`
+
+**Note:** it is important to include the trailing slash on the Solr URL.
