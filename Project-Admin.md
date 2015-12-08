@@ -2,6 +2,6 @@ The Project Admin panel allows users connected to a project via a Tomcat role to
 
 It contains the following sections:
 
-* [Object List (Admin Home)]()
+* [Object List (Admin Home)](https://github.com/ewg118/numishare/wiki/Object-List)
 * [Edit Object]()
 * [Modify Settings]()
