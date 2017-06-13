@@ -16,4 +16,7 @@ Two minor configurations need to be applied to Orbeon.
     `<property as="xs:anyURI" name="oxf.epilogue.theme" value="oxf:/config/theme-plain.xsl"/>`
   * Save file. Rename properties-local.xml.template to properties-local.xml.
 
+## Logging
+Logging is controlled by log4j.xml. See [XForms Logging](https://doc.orbeon.com/configuration/advanced/xforms-logging.html) for more information. ** Note:** You'll probably need to change the log paths from relative to absolute. The default Tomcat log directory is `/var/log/tomcat7`
+
 Finally, restart Tomcat for these changes to take effect: `sudo service tomcat7 restart`
