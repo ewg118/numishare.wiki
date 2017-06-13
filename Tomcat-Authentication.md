@@ -36,6 +36,16 @@ In essence, this restricts anything in the /numishare/admin/* namespace to an au
 
 **Note** The XForms web form pages (admin and admin/import) do not function via Apache Proxypass, so you will have to access the administrative section through Orbeon directly at port 8080.
 
+## Set Roles in Orbeon properties
+Following #4 in the [Orbeon Form Runner authentication](https://doc.orbeon.com/installation/tomcat.html#form-runner-authentication) documentation, edit `$TOMCAT_HOME/webapps/orbeon/WEB-INF/resources/config/properties-local.xml` and insert the following property:
+
+   <property
+       as="xs:string"
+       name="oxf.fr.authentication.container.roles"
+       value="other-project-roles numishare-admin"/>
+
+Substituting 'other-project-roles' for any other project necessary.
+
 ## BASIC Authentication
 BASIC authentication requires additional configuration, as of Orbeon 2016. See [https://doc.orbeon.com/installation/tomcat.html#basic-authentication](https://doc.orbeon.com/installation/tomcat.html#basic-authentication).
 
