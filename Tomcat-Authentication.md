@@ -36,6 +36,8 @@ In essence, this restricts anything in the /numishare/admin/* namespace to an au
 
 **Note** The XForms web form pages (admin and admin/import) do not function via Apache Proxypass, so you will have to access the administrative section through Orbeon directly at port 8080.
 
+## BASIC Authentication
+BASIC authentication requires additional configuration, as of Orbeon 2016. See [https://doc.orbeon.com/installation/tomcat.html#basic-authentication](https://doc.orbeon.com/installation/tomcat.html#basic-authentication).
 
 ## FORM Authentication
 By default, the BASIC authentication method is enabled in Orbeon, which means a simple, browser-based popup window will appear when attempting to access the Admin panel. This may be replaced with a login form page. The login and login-error pages are contained within the Numishare installation. The default `login-config` may be replaced with the following:
