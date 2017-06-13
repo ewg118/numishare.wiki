@@ -39,10 +39,7 @@ In essence, this restricts anything in the /numishare/admin/* namespace to an au
 ## Set Roles in Orbeon properties
 Following #4 in the [Orbeon Form Runner authentication](https://doc.orbeon.com/installation/tomcat.html#form-runner-authentication) documentation, edit `$TOMCAT_HOME/webapps/orbeon/WEB-INF/resources/config/properties-local.xml` and insert the following property:
 
-   <property
-       as="xs:string"
-       name="oxf.fr.authentication.container.roles"
-       value="other-project-roles numishare-admin"/>
+`<property as="xs:string" name="oxf.fr.authentication.container.roles" value="other-project-roles numishare-admin"/>`
 
 Substituting 'other-project-roles' for any other project necessary.
 
