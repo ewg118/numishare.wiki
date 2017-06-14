@@ -9,6 +9,22 @@ The default theme is a symlink of the 'ui' folder at `/usr/local/projects/numish
 
 Projects may be linked to themes linked in this folder in the [Modify Settings](https://github.com/ewg118/numishare/wiki/Modify-Settings) page.
 
+### Optional: Create proxy for themes (necessary for different ports and/or HTTPS)
+Because the theme URL had been hardcoded by presuming 'http' connections and Tomcat under port 8080, this has presented problems when attempting to run Numishare on other ports or secure HTTP. As of June 2017, it is now possible to edit a `<theme_url>` in the Numishare config file. This `<theme_url>` should end in a forward slash, as it is concatenated with the theme symlink discussed in the above section. In the event the theme URL should be set in the config, you may want to configure the theme folder to be available through ProxyPass without relying on the Tomcat port. First, ensure you have already enabled the mod_proxy in Apache.
+
+Edit your relevant Apache configuration under sites-enabled:
+
+        #Forward Numishare themes
+        ProxyPass        /themes/ http://localhost:8080/orbeon/numishare/themes/
+        ProxyPassReverse  /themes/ http://localhost:8080/orbeon/numishare/themes/
+
+        <Location /themes>
+            Order allow,deny
+            Allow from all
+        </Location>
+
+Substitute ports and protocols as necessary
+
 ## Altering Numishare Public UI pages on a per-project basis
 Numishare pages for the administrative and public user interfaces are controlled by the [Orbeon Page Flow Controller](http://wiki.orbeon.com/forms/doc/developer-guide/page-flow-controller) (PFC). Default pipelines that apply to all projects are controlled by regular expressions in the PFC. Like the Apache server configuration, the PFC pipelines are processed in order, so project-specific pipeline modifications must be placed before the generic regex-based catchall pipelines. For example, the home page of PELLA may be modified with a pipeline for "/numishare/pella/" rather than "/numishare/[^\/]+/". Most pages will link to a model defined by the XML Pipeline Language (XPL), but all will link to a view defined by XPL. The regex views contain relative paths to XPL files in the base Numishare installation (`/usr/local/projects/numishare`). These relative paths may be replaced with absolute paths (with the file:// protocol) for additional project files. It is important to note that paths within XPL files themselves are relative, so additional modifications may need to be made to XPL files within individual projects that are referenced by the view XPL in the PFC.
 
