@@ -15,8 +15,8 @@ Because the theme URL had been hardcoded by presuming 'http' connections and Tom
 Edit your relevant Apache configuration under sites-enabled:
 
         #Forward Numishare themes
-        ProxyPass        /themes/ http://localhost:8080/orbeon/numishare/themes/
-        ProxyPassReverse  /themes/ http://localhost:8080/orbeon/numishare/themes/
+        ProxyPass        /themes/ http://localhost:8080/orbeon/themes/
+        ProxyPassReverse  /themes/ http://localhost:8080/orbeon/themes/
 
         <Location /themes>
             Order allow,deny
