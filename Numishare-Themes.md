@@ -10,7 +10,7 @@ The default theme is a symlink of the 'ui' folder at `/usr/local/projects/numish
 Projects may be linked to themes linked in this folder in the [Modify Settings](https://github.com/ewg118/numishare/wiki/Modify-Settings) page.
 
 ### Optional: Create proxy for themes (necessary for different ports and/or HTTPS)
-Because the theme URL had been hardcoded by presuming 'http' connections and Tomcat under port 8080, this has presented problems when attempting to run Numishare on other ports or secure HTTP. As of June 2017, it is now possible to edit a `<theme_url>` in the Numishare config file. This `<theme_url>` should end in a forward slash, as it is concatenated with the theme symlink discussed in the above section. In the event the theme URL should be set in the config, you may want to configure the theme folder to be available through ProxyPass without relying on the Tomcat port. First, ensure you have already enabled the mod_proxy in Apache.
+Because the theme URL had been hardcoded by presuming 'http' connections and Tomcat under port 8080, this has presented problems when attempting to run Numishare on other ports or secure HTTP. As of June 2017, it is now possible to edit a `<themes_url>` in the Numishare config file. This `<themes_url>` is the URL of the themes folder, and should end in a forward slash, as it is concatenated with the theme symlink discussed in the above section. In the event the theme URL should be set in the config, you may want to configure the theme folder to be available through ProxyPass without relying on the Tomcat port. First, ensure you have already enabled the mod_proxy in Apache.
 
 Edit your relevant Apache configuration under sites-enabled:
 
