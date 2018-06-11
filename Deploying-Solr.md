@@ -9,7 +9,7 @@ Numishare requires [Apache Solr](http://lucene.apache.org/solr/) to power its pu
 
 ##Set Solr Home
 1. Create solr.xml in $TOMCAT_HOME/conf/Catalina/localhost
-1. Insert the following XML fragment (substituting directory paths when necessary):
+1. Insert the following XML fragment (substituting directory paths when necessary) **Note** - The Context fragement is the same in Tomcat8:
 
     `<Context docBase="/var/lib/tomcat7/webapps/solr.war" debug="0" crossContext="true">
         <Environment name="solr/home" type="java.lang.String" value="/usr/local/projects/numishare/solr-home" override="true"/>
