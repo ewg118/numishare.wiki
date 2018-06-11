@@ -1,4 +1,4 @@
-Numishare depends upon eXist-db as the XML database, but this could be switched with another XML database which follows the same REST protocols. The eXist WAR file should be placed in Tomcat's webapps folder. Instructions for building exist.war can be found [here](http://exist-db.org/exist/apps/doc/building.xml). I highly recommend following the first set of instructions for building the WAR from the standard distribution.
+Numishare depends upon eXist-db as the XML database, but this could be switched with another XML database which follows the same REST protocols. The eXist WAR file should be placed in Tomcat's webapps folder. [Download](http://exist-db.org/exist/apps/homepage/index.html) the latest stable build of eXist-db. It will contain the WAR file.
 
 Note: Be sure to rename the WAR file exist.war before placing into Tomcat's webapps folder
 
