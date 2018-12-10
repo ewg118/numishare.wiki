@@ -59,3 +59,6 @@ By default, the BASIC authentication method is enabled in Orbeon, which means a 
     </login-config>
 
 The /numishare/login and /numishare/login-failed paths above are defined in the Numishare Page Flow Controller (page-flow.xml) in the root installation directory.
+
+## Encrypted authentication
+Note that enabling encrypted SHA-256 or SHA-512 passwords has changed in Tomcat 8.5: https://stackoverflow.com/questions/39967289/how-to-use-digest-authentication-in-tomcat-8-5.
