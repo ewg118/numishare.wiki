@@ -11,3 +11,5 @@ By default, eXist has an “admin” user with administrative privileges, and th
 	</exist-config>
 
 You can use the client.sh to upload directly into Numishare and change usernames and passwords.
+
+*Note about deployment on Tomcat 8.5:* There is an incompatibility between betterForm Jars in eXist-db and Tomcat 8.5. Disable anything pertaining to betterForm in the web.xml in `/var/lib/tomcat8/webapps/exist`.
