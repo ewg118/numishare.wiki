@@ -1,9 +1,17 @@
 There are two avenues by which a physical specimen may be linked to a coin type URI: 
 
 1. By setting the URI in the Description and Typology tab (for certain attributions only)
-1. By inserting a URI for a reference in the References tab (when there may be multiple uncertain attributions from the same corpus or multiple URIs in different corpora, e.g., Ptolemaic coins in both PELLA and Ptolemaic Coins Online).
+1. By inserting a URI for a reference in the References tab (when there may be multiple uncertain attributions from the same corpus or multiple URIs in different corpora, e.g., Ptolemaic coins in both [PELLA](http://numismatics.org/pella) and [Ptolemaic Coins Online](http://numismatics.org/pco)).
+
+**Note:** So far these directions only applied to American Numismatic Society or other online type corpora published in Numishare. Machine-readable data and protocols have not been standardized across all type corpora, even among Nomisma partners. We hope that projects like Corpus Nummorum Thracorum and RPC Online will eventually provide machine-readable data through conventional HTTP content negotiation that will allow machine readable data to be incorporated into Numishare.
 
 ## Automated cataloging via typeDesc URI
 The default interface in the Description and Typology tab allows the user to manually insert dates, mints, authorities, legends, and other typological characteristics. Many of these categories can be connected directly to Nomisma URIs for those concepts through drop-down menus (for more narrowly-defined categories such as material or manufacture method) or look-up mechanisms where thousands of possibilities might occur (mints, people). However, the `<typeDesc>` element has always provided for a direct link to a coin type URI through the `xlink:href` XML attribute. In Numishare, the underlying code that constructs HTML pages, geoJSON for maps, Solr XML documents for indexing, etc., are able to read the machine-readable NUDS XML data behind that URI to construct human- and machine- readable documents that rely on the authoritative cataloging of individual coin type corpus projects. These NUDS XML files for coin types include Nomisma URIs as well, making it possible to generate maps and multilingual interfaces. This reduces the burden of cataloging physical specimens. Catalogers can focus their energy on inserting physical characteristics or findspot information rather than typologies--which also improves consistency across larger collections (reducing typos, incomplete data, etc.)
 
-To use this feature, select the radio button for "Web Resource" in the Description and Typology tab
+To use this feature, select the radio button for "Web Resource" in the Description and Typology tab. Paste a coin type URI into the Resource input box and click the "Search" button. This will trigger a lookup to extract NUDS XML from the target URI and ask you if the information presented on the screen is correct. 
+
+file:///home/komet/Pictures/Screenshot%20from%202019-03-29%2013-55-15.png
+
+If so, click "Yes," and if not, click "No" to clear the interface. After clicking "Yes", this URI will be embedded in the `<typeDesc>` `@xlink:href`, and Numishare will extract the data from the target source in real-time. The URI will also be made available in the RDF export for the project, enabling the integration of specimens into the Nomisma.org SPARQL endpoint for broader dissemination through [OCRE](http://numismatics.org/ocre), [CRRO](http://numismatics.org/crro), etc. 
+
+## Multiple type references
