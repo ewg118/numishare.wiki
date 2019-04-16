@@ -1,7 +1,7 @@
 This wiki provides documentation for deploying and extending Numishare.
 
 # Deployment
-The application can be deployed on any platform, but a stable Linux server distribution with a well-maintained package manager is recommended. Since Numishare is deployed on the ANS servers running Ubuntu 16.04 LTS, the following instructions are specific to deploying in Ubuntu, but the steps apply generally to any platform capable of running the Apache Tomcat servlet container. The installation process has been tested with Ubuntu 18.04 LTS with Java 11, and although the process is nearly identical, several changes have been noted in the pages below.
+The application can be deployed on any platform, but a stable Linux server distribution with a well-maintained package manager is recommended. Since Numishare is deployed on the ANS servers running Ubuntu 16.04 LTS, the following instructions are specific to deploying in Ubuntu, but the steps apply generally to any platform capable of running the Apache Tomcat servlet container. The installation process has been tested with Ubuntu 18.04 LTS, Tomcat 8+ with Java 11, and although the process is nearly identical, several changes have been noted in the pages below.
 
 1. [Installing Tomcat](https://github.com/ewg118/numishare/wiki/Installing-Tomcat)
 1. [Deploying Orbeon](https://github.com/ewg118/numishare/wiki/Deploying-Orbeon)
