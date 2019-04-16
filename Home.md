@@ -11,6 +11,7 @@ The application can be deployed on any platform, but a stable Linux server distr
 1. [Tomcat Authentication](https://github.com/ewg118/numishare/wiki/Tomcat-Authentication)
 1. [Installing Apache2 and Enabling mod_proxy](https://github.com/ewg118/numishare/wiki/Enabling-Apache-Proxypass)
 1. [Numishare Themes](https://github.com/ewg118/numishare/wiki/Numishare-Themes)
+1. **Optional:** [Enabling the Feedback form)[https://github.com/ewg118/numishare/wiki/Enabling-the-Feedback-form]
 
 # Interfaces
 Numishare has two administration interfaces: one for the Numishare superadmin accounts ('numishare-admin' Tomcat role) and one for users that belong to individual projects. If you are running Numishare for the first time, please refer to the Numishare Superadmin documentation, which contains information about creating and configuring new project collections in the eXist XML database.
