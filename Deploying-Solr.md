@@ -1,13 +1,14 @@
-Numishare requires [Apache Solr](http://lucene.apache.org/solr/) to power its public user interface. At the time of the publication of these instructions, the current version of Solr is 8.6.2. Within $TOMCAT_HOME/webapps/orbeon/WEB-INF/resources/apps/numishare, you will find a solr-home folder. Inside solr-home are folders that correspond to the Solr schema version, 1.5 and 1.6. The 1.6 folder includes configurations current to Solr 8.6.2 (September 2020).
+Numishare requires [Apache Solr](http://lucene.apache.org/solr/) to power its public user interface. At the time of the publication of these instructions, the current version of Solr is 8.6.2. Within /usr/local/projects/numishare/ ($NUMISHARE_HOME), you will find a solr-home folder. Inside solr-home are folders that correspond to the Solr schema version, 1.5 and 1.6. The 1.6 folder includes configurations current to Solr 8.6.2 (September 2020).
 
 The following instructions are for modern versions of Solr that run as a separate start-up service (by default, under port 8983) rather than a Tomcat WAR file (discontinued following Solr 4.10 in 2016). $NUMISHARE_HOME/solr-home/1.6 contains a conf folder. Conf includes all of the configuration files necessary for that particular version of Solr. The schema.xml file contains a list of fields necessary for text searching in Numishare, faceting browsing, mapping, and other such queries. By default, Solr outputs JSON, but the solrconfig.xml has been changed to output XML to avoid significant rewriting of XSLT throughout Numishare.
 
-**Important:** In 1.6 (or different schema version numbers), create a “data” folder and assign permissions which will grant the Solr service write access: `sudo chmod -R tomcat7:tomcat7 /usr/local/projects/numishare/solr-home/1.6/data`
+**Important:** In 1.6 (or different schema version numbers), create a “data” folder and assign permissions which will grant the Solr service write access. When following the instructions below to set up Solr as a start-up service, a 'solr' user will be given write access to these folders.
 
 ##Download and Install
 1. Download the latest version of Solr
 1. Unzip to the filesystem and follow Solr's [documentation](https://lucene.apache.org/solr/guide/8_6/taking-solr-to-production.html) to establish Solr as a start-up web service on the server, which by default will install Solr to /opt/solr and will create /var/solr as a separate directory for indexed data.
 
 ##Create Numishare Solr Core
-1. Navigate to $SOLR_HOME/server/solr and create a symlink in order to create a core for Numishare: `ln -s /usr/local/projects/numishare/solr-home/1.6/ numishare`
+1. Make Solr folders in Numishare writeable by the user bound to the Solr web service: `sudo chown -R solr:solr /usr/local/projects/numishare/solr-home/1.6/`
+1. Navigate to `/var/solr/data` and create a symlink in order to create a core for Numishare: `ln -s /usr/local/projects/numishare/solr-home/1.6/ numishare`
 1. Log into the Solr administrative panel, http://servername:8983, and navigate to the Core Admin Tab. Create a new core named `numishare` with an instanceDir of `numishare`
