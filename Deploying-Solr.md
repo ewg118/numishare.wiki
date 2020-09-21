@@ -11,4 +11,5 @@ The following instructions are for modern versions of Solr that run as a separat
 ##Create Numishare Solr Core
 1. Make Solr folders in Numishare writeable by the user bound to the Solr web service: `sudo chown -R solr:solr /usr/local/projects/numishare/solr-home/1.6/`
 1. Navigate to `/var/solr/data` and create a symlink in order to create a core for Numishare: `ln -s /usr/local/projects/numishare/solr-home/1.6/ numishare`
-1. Log into the Solr administrative panel, http://servername:8983, and navigate to the Core Admin Tab. Create a new core named `numishare` with an instanceDir of `numishare`
+1. Log into the Solr administrative panel, http://servername:8983, and navigate to the Core Admin Tab. Create a new core named `numishare` with an instanceDir of `numishare`, a dataDir of `data` (relative path to the instanceDir), config of `solrconfig.xml` and schema of `schema.xml`.
+1. This will now activate a core for Numishare accessible at http://servername:8983/solr/numishare/, which should be updated in the config/settings for Numishare projects.
