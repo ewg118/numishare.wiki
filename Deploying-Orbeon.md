@@ -2,17 +2,15 @@
 
 [Download](http://www.orbeon.com/download) the latest free, open source Orbeon Community Edition (CE) zip file. Within the root folder in this zip file, you'll find orbeon.war. Extract orbeon.war and place in the Tomcat webapps folder.
 
-$TOMCAT_HOME = `/var/lib/tomcat7` or `/var/lib/tomcat8`
+$TOMCAT_HOME = `/var/lib/tomcat8` or `/var/lib/tomcat9`
 
 Several minor configurations need to be applied to Orbeon.
 * Allow symlinks within the Orbeon webapp directory structure:
   * Create orbeon.xml in $TOMCAT_HOME/conf/Catalina/localhost
-  * **In Tomcat 7**: Insert the following XML fragment (substituting ”/var/lib/tomcat7” with $TOMCAT_HOME if necessary):
-    `<Context path="/orbeon" docBase="/var/lib/tomcat7/webapps/orbeon" allowLinking="true"/>`
-  * **In Tomcat 8**: The format for the Context has changed slightly:
-        `<Context path="/orbeon" docBase="/var/lib/tomcat8/webapps/orbeon">
-            <Resources allowLinking="true" />
-        </Context>`
+  * **In Tomcat 8 and 9**: The format for the Context has changed slightly:
+    <Context path="/orbeon" docBase="/var/lib/tomcat8/webapps/orbeon">
+        <Resources allowLinking="true" />
+    </Context>
   * Save the file.
 
 * Set the plain theme:
