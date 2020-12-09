@@ -3,6 +3,8 @@ Numishare depends upon eXist-db as the XML database, but this could be switched 
 ## eXist-db 5.x+
 Beginning with 5.0, eXist-db no longer packages a WAR file for deployment into a servlet container, and so the XML database software must be run as a standalone service (like the current version of Solr). Refer to the [installation documentation](http://exist-db.org/exist/apps/doc/basic-installation#installation), or specifically, the [advanced installation](http://exist-db.org/exist/apps/doc/advanced-installation#headless) instructions for deploying as a service on a web server.
 
+*Note* By default, the Jetty container that eXist-db runs in as a server is set to use port 8080 by default, which is the same as Tomcat. Refer to the [troubleshooting documentation](http://exist-db.org/exist/apps/doc/troubleshooting.xml#port-conflicts) to change Jetty to another port, e.g., 8888.
+
 ## eXist-db 4.7 and below (Tomcat)
 Packages for eXist-db 4.7 and below contain a WAR file can be deployed into Apache Tomcat. Be sure to rename the WAR file to exist.war before deploying. Note that the above installation instructions still apply for earlier versions of eXist-db.
 
