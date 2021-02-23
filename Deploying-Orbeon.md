@@ -7,10 +7,7 @@ $TOMCAT_HOME = `/var/lib/tomcat8` or `/var/lib/tomcat9`
 Several minor configurations need to be applied to Orbeon.
 * Allow symlinks within the Orbeon webapp directory structure:
   * Create orbeon.xml in $TOMCAT_HOME/conf/Catalina/localhost
-  * **In Tomcat 8 and 9**:
-        <Context path="/orbeon" docBase="/var/lib/tomcat8/webapps/orbeon">
-            <Resources allowLinking="true" />
-        </Context>
+  * **In Tomcat 8 and 9**: `<Context path="/orbeon" docBase="/var/lib/tomcat8/webapps/orbeon"><Resources allowLinking="true" /></Context>`
   * Save the file.
 
 * Set the plain theme:
