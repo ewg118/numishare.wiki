@@ -2,12 +2,14 @@
 
 [Download](http://www.orbeon.com/download) the latest free, open source Orbeon Community Edition (CE) zip file. Within the root folder in this zip file, you'll find orbeon.war. Extract orbeon.war and place in the Tomcat webapps folder.
 
-$TOMCAT_HOME = `/var/lib/tomcat8` or `/var/lib/tomcat9`
+**Note:** You must use the 2023.1 Community Edition on Tomcat10.
+
+$TOMCAT_HOME = `/var/lib/tomcat10`
 
 Several minor configurations need to be applied to Orbeon.
 * Allow symlinks within the Orbeon webapp directory structure:
   * Create orbeon.xml in $TOMCAT_HOME/conf/Catalina/localhost
-  * **In Tomcat 9**: `<Context path="/orbeon" docBase="/var/lib/tomcat9/webapps/orbeon"><Resources allowLinking="true" /></Context>`
+  * **In Tomcat 9**: `<Context path="/orbeon" docBase="/var/lib/tomcat10/webapps/orbeon"><Resources allowLinking="true" /></Context>`
   * Save the file.
   * Ensure the file is readable by tomcat, e.g., `chown tomcat:tomcat orbeon.xml`
 
@@ -17,6 +19,6 @@ Several minor configurations need to be applied to Orbeon.
   * Save file. Rename properties-local.xml.template to properties-local.xml.
 
 ## Logging
-Logging is controlled by log4j.xml. See [XForms Logging](https://doc.orbeon.com/configuration/advanced/xforms-logging.html) for more information. **Note:** You'll probably need to change the log paths from relative to absolute. The default Tomcat log directory is `/var/log/tomcat7` or `/var/log/tomcat8`
+Logging is controlled by log4j.xml. See [XForms Logging](https://doc.orbeon.com/configuration/advanced/xforms-logging.html) for more information. **Note:** You'll probably need to change the log paths from relative to absolute. The default Tomcat log directory is `/var/log/tomcat10`
 
-Finally, restart Tomcat for these changes to take effect: `sudo service tomcat7 restart`
+Finally, restart Tomcat for these changes to take effect: `sudo service tomcat10 restart`
