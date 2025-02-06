@@ -6,7 +6,7 @@ The following instructions are for modern versions of Solr that run as a separat
 
 ## Download and Install
 1. Download the latest version of Solr
-1. Unzip to the filesystem and follow Solr's [documentation](https://lucene.apache.org/solr/guide/8_6/taking-solr-to-production.html) to establish Solr as a start-up web service on the server, which by default will install Solr to /opt/solr and will create /var/solr as a separate directory for indexed data.
+1. Unzip to the filesystem and follow Solr's [documentation](https://solr.apache.org/guide/solr/latest/deployment-guide/taking-solr-to-production.html) to establish Solr as a start-up web service on the server, which by default will install Solr to /opt/solr and will create /var/solr as a separate directory for indexed data.
 1. In **Solr 9.x** Solr needs write access to directories that are symlinked in $SOLR_HOME. Edit `vi /etc/default/solr.in.sh` and set `SOLR_SECURITY_MANAGER_ENABLED=false` (and comment the line). Restart Solr after making the change.
 
 ## Create Numishare Solr Core
