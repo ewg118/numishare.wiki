@@ -1,7 +1,7 @@
 The administrative portion of Numishare should be closed off to non-authenticated users. We will want to create an new administrative group and user(s) that can access the /numishare/admin portion of the application. The instructions follow Tomcat authentication.
 
 ## Create a Tomcat User for Numishare Admin
-Edit `/var/lib/tomcat7/conf/tomcat-users.xml` and follow the commented out example in the file. Within the tomcat-users element, we want to create a new role `<role rolename="numishare-admin"/>` and at least one new user with a matching role, e.g., `<user username="admin" password="" roles="numishare-admin"/>`. By default, the passwords are stored in plain text within this file, but Tomcat authentication can be calibrated to use SHA-2 encoded passwords.
+Edit `/var/lib/tomcat10/conf/tomcat-users.xml` and follow the commented out example in the file. Within the tomcat-users element, we want to create a new role `<role rolename="numishare-admin"/>` and at least one new user with a matching role, e.g., `<user username="admin" password="" roles="numishare-admin"/>`. By default, the passwords are stored in plain text within this file, but Tomcat authentication can be calibrated to use SHA-2 encoded passwords.
 
 There may be multiple users belonging to the numishare-admin group. This group has the authorization to create new projects in Numishare, associating other Tomcat groups with collection names in the eXist XML database. Typically, the group name should match the eXist-db collection name.
 
@@ -13,7 +13,7 @@ After creating the user and role, save and exit the file and restart Tomcat for 
 ## Restrict Access to /numishare/admin in Orbeon
 Now that we have created a new 'numishare-admin' role in Tomcat, we can now restrict access to the administrative backend of Numishare through Orbeon's web.xml following the standard Tomcat protocol.
 
-Edit `/var/lib/tomcat7/webapps/orbeon/WEB-INF/web.xml` and scroll to the bottom of the file. We will place authentication instructions above the session-config element. After saving web.xml, restart Tomcat.
+Edit `/var/lib/tomcat10/webapps/orbeon/WEB-INF/web.xml` and scroll to the bottom of the file. We will place authentication instructions above the session-config element. After saving web.xml, restart Tomcat.
 
     <security-constraint>
         <web-resource-collection>
