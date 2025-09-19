@@ -3,7 +3,7 @@ In order that a single deployment of the Numishare Github repository into Orbeon
 ## Creating themes
 The default theme is a symlink of the 'ui' folder at `/usr/local/projects/numishare/ui`.
 
-1. Create `/var/lib/tomcat7/webapps/orbeon/WEB-INF/resources/apps/themes`, substituting /var/lib/tomcat7 with the appropriate $TOMCAT_HOME, if necessary.
+1. Create `/var/lib/tomcat10/webapps/orbeon/WEB-INF/resources/apps/themes`, substituting /var/lib/tomcat10 with the appropriate $TOMCAT_HOME, if necessary.
 1. Create a symlink called default `sudo ln -s /usr/local/projects/numishare/ui default`
 1. If necessary, check out additional other branches of Numishare onto the server, creating symlinks to the 'ui' folder accordingly, e. g., `sudo ln -s /usr/local/projects/ocre/ui ocre`
 
