@@ -15,6 +15,6 @@ Apache is not required for functionality, but is necessary to provide cleaner UR
 
 If you wish to deploy only a single Numishare project at the root of a domain name, then you may use `/` as the location instead of `/{projectname}`. 
 
-Save and exit the file. Restart Apache with `sudo service apache2 restart` for the changes to take effect. You should be able to access the home page of the harvester application by going to http://servername/projectname
+Save and exit the file. Restart Apache with `sudo service apache2 restart` for the changes to take effect. You should be able to access the home page of the Numishare project by going to http://servername/projectname
 
 **Note** The Numishare administrative XForms web form pages (/numishare/admin) do not function via Apache Proxypass, so you will have to access the administrative section through Orbeon directly at port 8080.
